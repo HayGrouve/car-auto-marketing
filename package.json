@@ -38,8 +38,7 @@
     "tw-animate-css": "^1.3.6"
   },
   "devDependencies": {
-    "nitro": "3.0.260610-beta",
-    "@playwright/test": "^1.60.0",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/typography": "^0.5.16",
     "@tanstack/eslint-config": "0.4.0",
     "@tanstack/history": "1.162.4",
@@ -53,6 +52,7 @@
     "@vitejs/plugin-react": "^6.0.1",
     "eslint": "^9.20.0",
     "jsdom": "^28.1.0",
+    "nitro": "3.0.260610-beta",
     "prettier": "^3.8.1",
     "sharp": "^0.35.1",
     "typescript": "^6.0.2",
